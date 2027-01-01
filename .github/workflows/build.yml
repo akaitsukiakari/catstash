@@ -51,7 +51,6 @@ jobs:
       - run: npx --no tauri build -- --locked
       - run: |
           cd target/release/bundle/nsis
-          for f in *.exe; do mv "$f" "${f// /-}"; done # GitHub would change the spaces
           sha256sum *.exe | tee SHA256SUMS
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
