@@ -1,0 +1,9 @@
+{
+  "name": "catstash-build",
+  "description": "Only the command line tool that builds the installer. The app itself has nothing from npm.",
+  "license": "GPL-3.0-only",
+  "private": true,
+  "devDependencies": {
+    "@tauri-apps/cli": "2.13.1"
+  }
+}
